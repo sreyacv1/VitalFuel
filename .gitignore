@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output & caches
+dist/
+dist-ssr/
+*.tsbuildinfo
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment / API keys
+.env
+.env.*
+!.env.example
+
+# Personal nutrition backups (safety guard)
+vitalfuel-backup-*.json
+vitalfuel-food-log-*.csv
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
